@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://osrs-tracker.freekmencke.com">
+  <a href="https://osrs-tracker.net">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github.com/osrs-tracker/osrs-tracker-web/raw/main/public/favicon-dark.png">
       <img alt="OSRS Tracker" src="https://github.com/osrs-tracker/osrs-tracker-web/raw/main/public/favicon.png">
