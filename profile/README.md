@@ -17,9 +17,9 @@
 - **[osrs-tracker-web](https://github.com/osrs-tracker/osrs-tracker-web)**: the website, with the XP Tracker, Price
   Tracker and the latest OSRS news.
 - **[osrs-tracker-api](https://github.com/osrs-tracker/osrs-tracker-api)**: the API that serves player, item and news
-  data to the website.
-- **[osrs-tracker-aws](https://github.com/osrs-tracker/osrs-tracker-aws)**: background jobs that save a daily snapshot
-  of every tracked player and keep the item list up to date.
+  data to the website, and the ingester that stores the daily snapshots and keeps the item list up to date.
+- **[osrs-tracker-aws](https://github.com/osrs-tracker/osrs-tracker-aws)**: background jobs that fetch a daily snapshot
+  of every tracked player and count the players online.
 - **[osrs-tracker-packages](https://github.com/osrs-tracker/osrs-tracker-packages)**: the shared
   [`@osrs-tracker`](https://www.npmjs.com/org/osrs-tracker) npm packages: data models, the hiscores client, logging and
   metrics.
