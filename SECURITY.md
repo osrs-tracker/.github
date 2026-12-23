@@ -15,7 +15,7 @@ Please don't open a public issue. Report it privately instead:
 
 - **GitHub:** the "Report a vulnerability" button on the repository's **Security** tab (private vulnerability
   reporting).
-- **Email:** the contact in [security.txt](https://osrs-tracker.freekmencke.com/.well-known/security.txt).
+- **Email:** the contact in [security.txt](https://osrs-tracker.net/.well-known/security.txt).
 
 Include the affected repository or URL, steps to reproduce, and the impact you expect.
 
